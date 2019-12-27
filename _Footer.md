@@ -3,7 +3,7 @@
 ***
 * Execução
 ***
-* Relatório
+* [relatorio](https://github.com/rafaelsuzano/javaselenium/wiki/Relatorio)
 
 
 
